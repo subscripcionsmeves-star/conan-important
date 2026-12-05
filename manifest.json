@@ -1,0 +1,35 @@
+{
+ "id": "cat.malaika.conan-important",
+ "version": "1.0.0",
+ "name": "Conan · Episodis importants",
+ "description": "Detective Conan amb només els episodis importants i les pel·lícules, en ordre. Selecció: XerBlade, Detective Conan Important Episode List (xerblade.com, CC BY-NC 4.0).",
+ "resources": [
+  "catalog",
+  {
+   "name": "meta",
+   "types": [
+    "series"
+   ],
+   "idPrefixes": [
+    "conanimp_"
+   ]
+  }
+ ],
+ "types": [
+  "series"
+ ],
+ "idPrefixes": [
+  "conanimp_"
+ ],
+ "catalogs": [
+  {
+   "type": "series",
+   "id": "conan-important",
+   "name": "Detective Conan · Episodis importants"
+  }
+ ],
+ "logo": "https://media.kitsu.app/anime/poster_images/210/medium.jpg",
+ "behaviorHints": {
+  "configurable": false
+ }
+}
